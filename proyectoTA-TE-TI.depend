@@ -1,0 +1,302 @@
+# depslib dependency file v1.0
+1738874900 source:c:\users\pc\documents\estudio\materias\algoritmos y estructura de datos\proyectota-te-ti\main.c
+	<stdio.h>
+	<stdlib.h>
+	<windows.h>
+	<time.h>
+	"Juego.h"
+
+1738874411 source:c:\users\pc\documents\estudio\materias\algoritmos y estructura de datos\proyectota-te-ti\funcionestda-lista.c
+	<stdlib.h>
+	<stdio.h>
+	<string.h>
+	<time.h>
+	"TDALista.h"
+
+1738874411 c:\users\pc\documents\estudio\materias\algoritmos y estructura de datos\proyectota-te-ti\tdalista.h
+
+1738874752 source:c:\users\pc\documents\estudio\materias\algoritmos y estructura de datos\proyectota-te-ti\juego.c
+	<stdio.h>
+	<stdlib.h>
+	<windows.h>
+	"Juego.h"
+
+1738874949 c:\users\pc\documents\estudio\materias\algoritmos y estructura de datos\proyectota-te-ti\juego.h
+
+1739395600 source:c:\users\pc\desktop\proyectota-te-ti\funcionestda-lista.c
+	<stdlib.h>
+	<stdio.h>
+	<string.h>
+	<time.h>
+	"TDALista.h"
+
+1739240736 c:\users\pc\desktop\proyectota-te-ti\tdalista.h
+
+1739484271 source:c:\users\pc\desktop\proyectota-te-ti\juego.c
+	<stdio.h>
+	<stdlib.h>
+	<windows.h>
+	<time.h>
+	<string.h>
+	"Juego.h"
+	"TDALista.h"
+
+1739484271 c:\users\pc\desktop\proyectota-te-ti\juego.h
+	"TDALista.h"
+	<stdio.h>
+
+1739244004 source:c:\users\pc\desktop\proyectota-te-ti\main.c
+	"Juego.h"
+	"TDALista.h"
+	"conectarApi.h"
+
+1739155297 source:c:\users\pc\desktop\proyectota-te-ti\conectarapi.c
+
+1739155297 c:\users\pc\desktop\proyectota-te-ti\conectarapi.h
+
+1739155298 source:e:\tp algoritmos 2\proyectota-te-ti\proyectota-te-ti\conectarapi.c
+
+1739487067 source:e:\tp algoritmos 2\proyectota-te-ti\proyectota-te-ti\main.c
+	"Juego.h"
+	"TDALista.h"
+	"conectarApi.h"
+
+1739484272 e:\tp algoritmos 2\proyectota-te-ti\proyectota-te-ti\juego.h
+	"TDALista.h"
+	<stdio.h>
+
+1739240738 e:\tp algoritmos 2\proyectota-te-ti\proyectota-te-ti\tdalista.h
+
+1739488527 e:\tp algoritmos 2\proyectota-te-ti\proyectota-te-ti\conectarapi.h
+
+1739486561 source:e:\tp algoritmos 2\proyectota-te-ti\proyectota-te-ti\funcionestda-lista.c
+	<stdlib.h>
+	<stdio.h>
+	<string.h>
+	<time.h>
+	"TDALista.h"
+
+1739487138 source:e:\tp algoritmos 2\proyectota-te-ti\proyectota-te-ti\juego.c
+	<stdio.h>
+	<stdlib.h>
+	<windows.h>
+	<time.h>
+	<string.h>
+	"Juego.h"
+	"TDALista.h"
+
+1739486561 source:e:\tp algoritmos\maremoto-tacti\funcionestda-lista.c
+	<stdlib.h>
+	<stdio.h>
+	<string.h>
+	<time.h>
+	"TDALista.h"
+
+1739240738 e:\tp algoritmos\maremoto-tacti\tdalista.h
+
+1739487138 source:e:\tp algoritmos\maremoto-tacti\juego.c
+	<stdio.h>
+	<stdlib.h>
+	<windows.h>
+	<time.h>
+	<string.h>
+	"Juego.h"
+	"TDALista.h"
+
+1739484272 e:\tp algoritmos\maremoto-tacti\juego.h
+	"TDALista.h"
+	<stdio.h>
+
+1739487067 source:e:\tp algoritmos\maremoto-tacti\main.c
+	"Juego.h"
+	"TDALista.h"
+	"conectarApi.h"
+
+1739491793 e:\tp algoritmos\maremoto-tacti\conectarapi.h
+	<stdio.h>
+	<curl/curl.h>
+	<string.h>
+
+1739740896 source:c:\users\pc\desktop\maremoto-tacti\conectarapi.c
+	"conectarApi.h"
+
+1739740896 c:\users\pc\desktop\maremoto-tacti\conectarapi.h
+	<stdio.h>
+	<curl/curl.h>
+	<string.h>
+	"TDALista.h"
+	"Juego.h"
+
+1739678417 source:c:\users\pc\desktop\maremoto-tacti\funcionestda-lista.c
+	<stdlib.h>
+	<stdio.h>
+	<string.h>
+	<time.h>
+	"TDALista.h"
+
+1739678159 c:\users\pc\desktop\maremoto-tacti\tdalista.h
+
+1739742517 source:c:\users\pc\desktop\maremoto-tacti\juego.c
+	<stdio.h>
+	<stdlib.h>
+	<windows.h>
+	<time.h>
+	<string.h>
+	"Juego.h"
+
+1739739858 c:\users\pc\desktop\maremoto-tacti\juego.h
+	"TDALista.h"
+	"conectarApi.h"
+	<stdio.h>
+
+1739684181 source:c:\users\pc\desktop\maremoto-tacti\main.c
+	"Juego.h"
+	"TDALista.h"
+	"conectarApi.h"
+
+1739598543 source:c:\users\pc\desktop\nueva carpeta\maremoto-tacti\conectarapi.c
+	"conectarApi.h"
+
+1739598543 c:\users\pc\desktop\nueva carpeta\maremoto-tacti\conectarapi.h
+	<stdio.h>
+	<curl/curl.h>
+	<string.h>
+
+1739599129 source:c:\users\pc\desktop\nueva carpeta\maremoto-tacti\funcionestda-lista.c
+	<stdlib.h>
+	<stdio.h>
+	<string.h>
+	<time.h>
+	"TDALista.h"
+
+1739599129 c:\users\pc\desktop\nueva carpeta\maremoto-tacti\tdalista.h
+
+1739600034 source:c:\users\pc\desktop\nueva carpeta\maremoto-tacti\juego.c
+	<stdio.h>
+	<windows.h>
+	<time.h>
+	<string.h>
+	"Juego.h"
+	"TDALista.h"
+
+1739599234 c:\users\pc\desktop\nueva carpeta\maremoto-tacti\juego.h
+	"TDALista.h"
+	<stdio.h>
+
+1739598543 source:c:\users\pc\desktop\nueva carpeta\maremoto-tacti\main.c
+	"Juego.h"
+	"TDALista.h"
+	"conectarApi.h"
+
+1739760882 source:c:\users\pc\desktop\nueva carpeta\maremotoordenado\maremoto-tacti\conectarapi.c
+	"conectarApi.h"
+
+1739757174 c:\users\pc\desktop\nueva carpeta\maremotoordenado\maremoto-tacti\conectarapi.h
+	<stdio.h>
+	<curl/curl.h>
+	<string.h>
+	"TDALista.h"
+	"Juego.h"
+
+1739759584 c:\users\pc\desktop\nueva carpeta\maremotoordenado\maremoto-tacti\tdalista.h
+
+1739759930 c:\users\pc\desktop\nueva carpeta\maremotoordenado\maremoto-tacti\juego.h
+	"TDALista.h"
+	"conectarApi.h"
+	<stdio.h>
+
+1739759584 source:c:\users\pc\desktop\nueva carpeta\maremotoordenado\maremoto-tacti\funcionestda-lista.c
+	<stdlib.h>
+	<stdio.h>
+	<string.h>
+	<time.h>
+	"TDALista.h"
+
+1739760882 source:c:\users\pc\desktop\nueva carpeta\maremotoordenado\maremoto-tacti\juego.c
+	<stdio.h>
+	<stdlib.h>
+	<windows.h>
+	<time.h>
+	<string.h>
+	"Juego.h"
+	"utilidades.h"
+	"informe.h"
+
+1739758382 c:\users\pc\desktop\nueva carpeta\maremotoordenado\maremoto-tacti\utilidades.h
+	"Juego.h"
+
+1739755914 source:c:\users\pc\desktop\nueva carpeta\maremotoordenado\maremoto-tacti\main.c
+	"Juego.h"
+	"TDALista.h"
+	"conectarApi.h"
+
+1739758398 source:c:\users\pc\desktop\nueva carpeta\maremotoordenado\maremoto-tacti\utilidades.c
+	"utilidades.h"
+	"Juego.h"
+	<string.h>
+
+1739754393 source:c:\users\pc\desktop\nueva carpeta\maremotoordenado\maremoto-tacti\informe.c
+	"informe.h"
+	"Juego.h"
+	<string.h>
+
+1739755886 c:\users\pc\desktop\nueva carpeta\maremotoordenado\maremoto-tacti\informe.h
+	"TDALista.h"
+	<stdio.h>
+
+1739754837 source:c:\users\equipo\desktop\maremoto-tacti\conectarapi.c
+	"conectarApi.h"
+
+1739754837 c:\users\equipo\desktop\maremoto-tacti\conectarapi.h
+	<stdio.h>
+	<curl/curl.h>
+	<string.h>
+	"TDALista.h"
+	"Juego.h"
+
+1739754837 c:\users\equipo\desktop\maremoto-tacti\tdalista.h
+
+1739754837 c:\users\equipo\desktop\maremoto-tacti\juego.h
+	"TDALista.h"
+	"conectarApi.h"
+	<stdio.h>
+
+1739754837 source:c:\users\equipo\desktop\maremoto-tacti\funcionestda-lista.c
+	<stdlib.h>
+	<stdio.h>
+	<string.h>
+	<time.h>
+	"TDALista.h"
+
+1739754837 source:c:\users\equipo\desktop\maremoto-tacti\informe.c
+	"informe.h"
+	"Juego.h"
+	<string.h>
+
+1739754837 c:\users\equipo\desktop\maremoto-tacti\informe.h
+	"TDALista.h"
+	<stdio.h>
+
+1739754837 source:c:\users\equipo\desktop\maremoto-tacti\main.c
+	"Juego.h"
+	"TDALista.h"
+	"conectarApi.h"
+
+1739754837 source:c:\users\equipo\desktop\maremoto-tacti\utilidades.c
+	"utilidades.h"
+	"Juego.h"
+	<string.h>
+
+1739754837 c:\users\equipo\desktop\maremoto-tacti\utilidades.h
+	"Juego.h"
+
+1739755092 source:c:\users\equipo\desktop\maremoto-tacti\juego.c
+	<stdio.h>
+	<stdlib.h>
+	<windows.h>
+	<time.h>
+	<string.h>
+	"Juego.h"
+	"utilidades.h"
+	"informe.h"
+
