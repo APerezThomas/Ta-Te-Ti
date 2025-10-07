@@ -1,5 +1,4 @@
-# **TaCTi**  
-**Grupo: Maremoto**  
+# **Ta-Te-Ti**  
 
 ## **Antes de Jugar**  
 
